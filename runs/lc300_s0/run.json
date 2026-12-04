@@ -1,0 +1,33 @@
+{
+ "name": "lc300_s0",
+ "model": "yolo26n.pt",
+ "schedule": "linear",
+ "decay": 0.2,
+ "lpft": 0,
+ "args": {
+  "data": "data/ppe-lc300/data.yaml",
+  "epochs": 30,
+  "imgsz": 640,
+  "optimizer": "AdamW",
+  "lr0": 0.002,
+  "batch": 16,
+  "workers": 4,
+  "seed": 0,
+  "device": "0",
+  "plots": true
+ },
+ "data_sha256": "a17e3c51ccc85815337cd1970182fb0022156c50c52f38fcb8cb908090ceedd6",
+ "data_splits_sha256": {
+  "train": "239da313ee0f1a71d14b1856ed657e12fbb993e62258de937b11a69d7548118a",
+  "val": "1499235b019038ad5ca9a20114ca1d892ceea606b57e4d90ebc4e43982df34f8"
+ },
+ "env": {
+  "python": "3.12.10",
+  "torch": "2.5.1+cu121",
+  "ultralytics": "8.4.226",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "git": "e077e8a-dirty"
+ },
+ "minutes": 4.03
+}
